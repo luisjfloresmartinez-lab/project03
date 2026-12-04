@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charts | Sleep Hours &amp; NAIA Sprinter Performance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Correlation Between Sleep Hours and NAIA Sprinters Performance</h1>
+    <p>CS 111 – Project 03 | Charts | Luis Flores</p>
+    <p>
+        <a href="index.html">Home</a> |
+        <a href="analysis.html">Data and Analysis</a> |
+        <a href="charts.html">Charts</a> |
+        <a href="results.html">Results and Conclusions</a>
+    </p>
+    <hr>
+
+    <h2>Survey Charts</h2>
+    <p>These three charts show the main findings from the 28 NAIA sprinters using three different Chart.js chart types (bar, pie, and scatter) based on the Excel analysis.</p>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <h3>Mean Performance Rating by Sleep Group</h3>
+    <p>Average performance rating (1–100) for sprinters sleeping under 8 hours versus 8 hours or more.</p>
+
+    <canvas width="520" height="250" id="sleepGroupChart" role="img" aria-label="Average performance rating for sprinters sleeping under 8 hours versus 8 hours or more.">Average performance rating for sprinters sleeping under 8 hours versus 8 hours or more.</canvas>
+
+    <script>
+        new Chart(document.getElementById('sleepGroupChart'), {
+            type: 'bar',
+            data: {
+                labels: ['Below 8 Hours (<8h)', '8 Hours or More (>=8h)'],
+                datasets: [{
+                    label: 'Mean Performance Rating (1-100)',
+                    data: [74.36, 90.64],
+                    backgroundColor: ['#d9822b', '#25638f']
+                }]
+            },
+            options: {
+                responsive: false,
+                plugins: {
+                    title: { display: true, text: 'Mean Performance Rating by Sleep Group' },
+                    legend: { display: false }
+                },
+                scales: { y: { beginAtZero: true, max: 100, title: { display: true, text: 'Performance Rating (1-100)' } } }
+            }
+        });
+    </script>
+
+    <h3>Self-Reported Performance Level</h3>
+    <p>Share of the 28 sprinters by current performance level compared to their personal best.</p>
+
+    <canvas width="520" height="250" id="performanceLevelChart" role="img" aria-label="Share of the 28 sprinters by current performance level compared to their personal best.">Share of the 28 sprinters by current performance level compared to their personal best.</canvas>
+
+    <script>
+        new Chart(document.getElementById('performanceLevelChart'), {
+            type: 'pie',
+            data: {
+                labels: ['Currently below my best', 'Near my personal best', 'At my personal best'],
+                datasets: [{
+                    label: 'Number of Sprinters',
+                    data: [13, 10, 5],
+                    backgroundColor: ['#d9822b', '#25638f', '#3d8b63']
+                }]
+            },
+            options: {
+                responsive: false,
+                plugins: {
+                    title: { display: true, text: 'Performance Level Relative to Personal Best (N = 28)' },
+                    legend: { position: 'bottom' }
+                }
+            }
+        });
+    </script>
+
+    <h3>Sleep Hours vs. Performance Rating</h3>
+    <p>Scatter plot of nightly sleep hours and performance rating across all 28 sprinters (r = 0.702).</p>
+
+    <canvas width="520" height="260" id="sleepScatterChart" role="img" aria-label="Scatter plot of nightly sleep hours and performance rating across all 28 sprinters.">Scatter plot of nightly sleep hours and performance rating across all 28 sprinters.</canvas>
+
+    <script>
+        new Chart(document.getElementById('sleepScatterChart'), {
+            type: 'scatter',
+            data: {
+                datasets: [{
+                    label: 'NAIA Sprinters (n = 28)',
+                    data: [
+                        { x: 8, y: 90 }, { x: 7, y: 80 }, { x: 6, y: 75 }, { x: 9, y: 100 },
+                        { x: 8, y: 99 }, { x: 9, y: 80 }, { x: 9, y: 100 }, { x: 7, y: 80 },
+                        { x: 7, y: 90 }, { x: 8, y: 70 }, { x: 5, y: 60 }, { x: 9, y: 100 },
+                        { x: 9, y: 80 }, { x: 6, y: 66 }, { x: 7, y: 85 }, { x: 8, y: 90 },
+                        { x: 9, y: 100 }, { x: 6, y: 60 }, { x: 7, y: 75 }, { x: 8, y: 90 },
+                        { x: 8, y: 90 }, { x: 7, y: 100 }, { x: 5, y: 70 }, { x: 6, y: 70 },
+                        { x: 8, y: 100 }, { x: 7, y: 60 }, { x: 8, y: 80 }, { x: 7, y: 70 }
+                    ],
+                    backgroundColor: '#25638f'
+                }]
+            },
+            options: {
+                responsive: false,
+                plugins: {
+                    title: { display: true, text: 'Sleep Hours vs. Performance Rating (r = 0.702)' },
+                    legend: { display: false }
+                },
+                scales: {
+                    x: { type: 'linear', min: 4, max: 10, ticks: { stepSize: 1 }, title: { display: true, text: 'Average Nightly Sleep Hours' } },
+                    y: { min: 50, max: 105, title: { display: true, text: 'Performance Rating (1-100)' } }
+                }
+            }
+        });
+    </script>
+
+    <hr>
+    <p>CS 111 Project 03 – Huntington University.</p>
+</body>
+</html>

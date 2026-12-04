@@ -1,0 +1,40 @@
+body {
+    background-color: #eef3f7;
+    color: #1f2d3d;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    font-size: 16px;
+    margin: 30px;
+    padding: 0 10px;
+    line-height: 1.55;
+}
+
+h1 {
+    color: #1c3d5a;
+    text-align: center;
+}
+
+h2 {
+    color: #1c3d5a;
+    border-bottom: 1px solid #c5d1dc;
+}
+
+h3 {
+    color: #1c3d5a;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+a {
+    color: #145da0;
+}
+
+canvas {
+    max-width: 100%;
+    height: auto !important;
+}
