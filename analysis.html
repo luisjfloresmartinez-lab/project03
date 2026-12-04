@@ -18,21 +18,21 @@
     <hr>
 
     <h2>Data Collection</h2>
-    <p>The dataset consists of 28 real responses collected from NAIA Track and Field sprinters at Huntington University. Each record captures nightly sleep hours, self-rated current performance (1–100 scale), weekly training hours, sleep continuity pattern, performance level relative to personal best, alcohol and smoking habits, personal best sprint time, most recent race time, and a calculated sleep-duration group.</p>
+    <p>This dataset has 28 real survey responses from NAIA Track and Field sprinters at Huntington University. Each row includes nightly sleep hours, performance rating from 1 to 100, weekly training hours, sleep pattern, how they are doing compared to their personal best, alcohol and smoking habits, best time, last race time, and a sleep group label.</p>
 
-    <h2>Excel Methodology and Summary Statistics</h2>
-    <p>All statistical calculations were performed directly in Microsoft Excel using structured formulas across the 28 records:</p>
+    <h2>Data Analysis</h2>
+    <p>I analyzed the 28 rows in Excel using standard formulas to summarize the data and compare groups:</p>
     <ul>
-        <li><strong>Overall Descriptive Statistics (AVERAGE, MEDIAN, MIN, MAX):</strong> Across the full sample of 28 sprinters, nightly sleep averaged 7.43 hours (median 7.50, range 5 to 9 hours), current performance rating averaged 82.50 (median 80.00, range 60 to 100), and weekly training volume averaged 10.00 hours (median 10.00, range 6 to 15 hours).</li>
-        <li><strong>Sleep Group Comparison (IF, COUNTIF, AVERAGEIF):</strong> An IF formula divided the roster into two equal groups of 14 sprinters. The <em>Below 8 Hours</em> group (n = 14) averaged 6.43 sleep hours, 9.50 training hours per week, and a performance rating of 74.36 (median 72.50, range 60 to 100). The <em>8 Hours or More</em> group (n = 14) averaged 8.43 sleep hours, 10.50 training hours per week, and a performance rating of 90.64 (median 90.00, range 70 to 100).</li>
-        <li><strong>Hour-by-Hour Performance Breakdown:</strong> Breaking down performance ratings by exact nightly sleep duration shows a steady upward progression: 5 hours (n = 2, mean 65.00), 6 hours (n = 4, mean 67.75), 7 hours (n = 8, mean 80.00), 8 hours (n = 8, mean 88.63), and 9 hours (n = 6, mean 93.33).</li>
-        <li><strong>Categorical Distributions (COUNTIF):</strong> For sleep quality, 15 sprinters (53.6%) reported continuous uninterrupted sleep while 13 (46.4%) reported interrupted sleep with awakenings. Relative to personal bests, 13 sprinters (46.4%) rated themselves below their best, 10 (35.7%) near their personal best, and 5 (17.9%) at their personal best. Regarding lifestyle habits, 18 sprinters (64.3%) reported zero alcohol consumption (5 rarely, 5 sometimes) and 22 (78.6%) reported zero smoking (3 rarely, 3 sometimes).</li>
-        <li><strong>Correlation Analysis (CORREL):</strong> Pearson correlation coefficients revealed a strong positive linear relationship between nightly sleep hours and performance rating (r = 0.702), compared with weak positive correlations between weekly training hours and performance rating (r = 0.258) and between sleep hours and training hours (r = 0.253).</li>
+        <li><strong>Overall Numbers (AVERAGE, MEDIAN, MIN, MAX):</strong> Across all 28 sprinters, average sleep was 7.43 hours (median 7.50, min 5, max 9), average performance rating was 82.50 (median 80.00, min 60, max 100), and average weekly training was 10.00 hours (median 10.00, min 6, max 15).</li>
+        <li><strong>Sleep Groups (IF, COUNTIF, AVERAGEIF):</strong> Using an IF formula, the 28 sprinters split evenly into 14 in the <em>Below 8 Hours</em> group and 14 in the <em>8 Hours or More</em> group. The under-8-hours group had a mean of 6.43 sleep hours, 9.50 training hours per week, and a performance rating average of 74.36 (median 72.50, min 60, max 100). The 8-or-more-hours group had a mean of 8.43 sleep hours, 10.50 training hours per week, and a performance rating average of 90.64 (median 90.00, min 70, max 100).</li>
+        <li><strong>By Sleep Hours (5h to 9h):</strong> Looking at each sleep hour value, average performance ratings went up as sleep increased: 5 hours (2 sprinters, average 65.00), 6 hours (4 sprinters, average 67.75), 7 hours (8 sprinters, average 80.00), 8 hours (8 sprinters, average 88.63), and 9 hours (6 sprinters, average 93.33).</li>
+        <li><strong>Other Survey Counts (COUNTIF):</strong> For sleep quality, 15 sprinters (53.6%) reported continuous uninterrupted sleep and 13 (46.4%) reported interrupted sleep with awakenings. For performance level compared to their personal best, 13 (46.4%) said they are currently below their best, 10 (35.7%) are near their personal best, and 5 (17.9%) are at their personal best. For habits, 18 (64.3%) said they do not drink alcohol (5 rarely, 5 sometimes) and 22 (78.6%) said they do not smoke (3 rarely, 3 sometimes).</li>
+        <li><strong>Correlations (CORREL):</strong> Sleep hours had a strong positive correlation with performance rating (r = 0.702). Weekly training hours had a weak positive correlation with performance rating (r = 0.258) and with sleep hours (r = 0.253).</li>
     </ul>
 
     <h2>Download the Data</h2>
     <p><a href="data.csv" download="data.csv">Download cleaned sprinter dataset (CSV)</a></p>
-    <p>This public-use CSV file contains all 28 cleaned records with no names, email addresses, or other personal identifiers.</p>
+    <p>This CSV file has the 28 cleaned records and does not include names, emails, or other personal info.</p>
 
     <hr>
     <p>CS 111 Project 03 – Huntington University.</p>
