@@ -18,12 +18,21 @@
     <hr>
 
     <h2>Data Collection</h2>
-    <p>The dataset includes 28 responses from NAIA Track and Field sprinters at Huntington University. Each row records nightly sleep hours, self-rated performance rating (1–100), weekly training hours, sleep pattern, performance level relative to personal best, alcohol and smoking habits, best time, last race time, and sleep group.</p>
-    <h2>Data Analysis</h2>
-    <p>Using Excel, an IF formula split the 28 sprinters into two groups of 14: Below 8 Hours (mean 6.43 sleep hours, mean performance rating 74.36) and 8 Hours or More (mean 8.43 sleep hours, mean performance rating 90.64). COUNTIF and AVERAGEIF summarized group counts and averages, CORREL found a strong correlation between sleep hours and performance rating (r = 0.702), and AVERAGE, MEDIAN, MIN, and MAX gave overall averages of 7.43 sleep hours, 82.50 performance rating, and 10.00 weekly training hours.</p>
+    <p>The dataset consists of 28 real responses collected from NAIA Track and Field sprinters at Huntington University. Each record captures nightly sleep hours, self-rated current performance (1–100 scale), weekly training hours, sleep continuity pattern, performance level relative to personal best, alcohol and smoking habits, personal best sprint time, most recent race time, and a calculated sleep-duration group.</p>
+
+    <h2>Excel Methodology and Summary Statistics</h2>
+    <p>All statistical calculations were performed directly in Microsoft Excel using structured formulas across the 28 records:</p>
+    <ul>
+        <li><strong>Overall Descriptive Statistics (AVERAGE, MEDIAN, MIN, MAX):</strong> Across the full sample of 28 sprinters, nightly sleep averaged 7.43 hours (median 7.50, range 5 to 9 hours), current performance rating averaged 82.50 (median 80.00, range 60 to 100), and weekly training volume averaged 10.00 hours (median 10.00, range 6 to 15 hours).</li>
+        <li><strong>Sleep Group Comparison (IF, COUNTIF, AVERAGEIF):</strong> An IF formula divided the roster into two equal groups of 14 sprinters. The <em>Below 8 Hours</em> group (n = 14) averaged 6.43 sleep hours, 9.50 training hours per week, and a performance rating of 74.36 (median 72.50, range 60 to 100). The <em>8 Hours or More</em> group (n = 14) averaged 8.43 sleep hours, 10.50 training hours per week, and a performance rating of 90.64 (median 90.00, range 70 to 100).</li>
+        <li><strong>Hour-by-Hour Performance Breakdown:</strong> Breaking down performance ratings by exact nightly sleep duration shows a steady upward progression: 5 hours (n = 2, mean 65.00), 6 hours (n = 4, mean 67.75), 7 hours (n = 8, mean 80.00), 8 hours (n = 8, mean 88.63), and 9 hours (n = 6, mean 93.33).</li>
+        <li><strong>Categorical Distributions (COUNTIF):</strong> For sleep quality, 15 sprinters (53.6%) reported continuous uninterrupted sleep while 13 (46.4%) reported interrupted sleep with awakenings. Relative to personal bests, 13 sprinters (46.4%) rated themselves below their best, 10 (35.7%) near their personal best, and 5 (17.9%) at their personal best. Regarding lifestyle habits, 18 sprinters (64.3%) reported zero alcohol consumption (5 rarely, 5 sometimes) and 22 (78.6%) reported zero smoking (3 rarely, 3 sometimes).</li>
+        <li><strong>Correlation Analysis (CORREL):</strong> Pearson correlation coefficients revealed a strong positive linear relationship between nightly sleep hours and performance rating (r = 0.702), compared with weak positive correlations between weekly training hours and performance rating (r = 0.258) and between sleep hours and training hours (r = 0.253).</li>
+    </ul>
+
     <h2>Download the Data</h2>
     <p><a href="data.csv" download="data.csv">Download cleaned sprinter dataset (CSV)</a></p>
-    <p>This public-use CSV file contains no names, email addresses, or other personal identifiers.</p>
+    <p>This public-use CSV file contains all 28 cleaned records with no names, email addresses, or other personal identifiers.</p>
 
     <hr>
     <p>CS 111 Project 03 – Huntington University.</p>
